@@ -1,0 +1,28 @@
+{
+    "name": "algweb/mvc",
+    "description": "Sistema Base MVC",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "Algweb\\Mvc\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "andre luiz"
+        }
+    ],
+    "minimum-stability": "stable",
+    "require": {
+        "php":">=8.0"
+    },
+    "autoload":{
+        "psr-4":{
+            "app\\":"app/",
+            "core\\":"core/"
+        },
+        "files":[
+            "config/config.php"
+        ]
+    }
+}
